@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, eu sou o Anderson 👋
 
-<!--
-**KayaKneon1/KayaKneon1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Tecnologia em Sistemas para Internet (TSI)** no **IFPB Campus Picuí**, focado em desenvolvimento web e bancos de dados.
 
-Here are some ideas to get you started:
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [Projeto-Arvore](https://github.com/KayaKneon1/Projeto-Arvore) | Sistema web de reserva de assentos de cinema com árvore rubro-negra implementada do zero | React, Vite, Node.js, Express, SQLite |
+| [simulador_biblioteca](https://github.com/KayaKneon1/simulador_biblioteca) | Sistema de biblioteca com livros, usuários e empréstimos, com autenticação JWT e bcrypt | Node.js, Express, Prisma, JWT, bcrypt |
+| [Atividades_DB](https://github.com/KayaKneon1/Atividades_DB) | Atividades práticas de banco de dados | MongoDB, ORM, Redis, Neo4j |
+
+## 📚 O que estou estudando
+
+- Desenvolvimento web full-stack com JavaScript
+- Estruturas de dados aplicadas a sistemas reais
+- Bancos de dados relacionais, NoSQL e grafos
+- Autenticação e segurança em aplicações web
+
+## 📫 Contato
+
+- GitHub: [@KayaKneon1](https://github.com/KayaKneon1)
+
+---
+
+⭐ Veja meus repositórios fixados abaixo para conhecer os projetos.
