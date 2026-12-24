@@ -28,6 +28,7 @@ Estudante de **Tecnologia em Sistemas para Internet (TSI)** no **IFPB Campus Pic
 
 ## 📫 Contato
 
+- 📧 E-mail: [kayqueanderson385@gmail.com](mailto:kayqueanderson385@gmail.com)
 - GitHub: [@KayaKneon1](https://github.com/KayaKneon1)
 
 ---
