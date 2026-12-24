@@ -18,6 +18,8 @@ Estudante de **Tecnologia em Sistemas para Internet (TSI)** no **IFPB Campus Pic
 | [Projeto-Arvore](https://github.com/KayaKneon1/Projeto-Arvore) | Sistema web de reserva de assentos de cinema com árvore rubro-negra implementada do zero | React, Vite, Node.js, Express, SQLite |
 | [simulador_biblioteca](https://github.com/KayaKneon1/simulador_biblioteca) | Sistema de biblioteca com livros, usuários e empréstimos, com autenticação JWT e bcrypt | Node.js, Express, Prisma, JWT, bcrypt |
 | [Atividades_DB](https://github.com/KayaKneon1/Atividades_DB) | Atividades práticas de banco de dados | MongoDB, ORM, Redis, Neo4j |
+| [Atividade-redis](https://github.com/KayaKneon1/Atividade-redis) | Atividades com Redis e BullMQ: filas, streams e processamento assíncrono | Redis, BullMQ, Node.js |
+| [Estudos-IF](https://github.com/KayaKneon1/Estudos-IF) | Estudos e projetos em equipe do IFPB | HTML, JavaScript |
 
 ## 📚 O que estou estudando
 
